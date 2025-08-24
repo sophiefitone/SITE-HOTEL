@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hôtel Le Rêve Bleu</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Hôtel Le Rêve Bleu</div>
+            <button class="menu-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#rooms">Chambres</a></li>
+                <li><a href="#carousel-container">Galerie</a></li>
+                <li><a href="#book">Réserver</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1>Votre Séjour de Rêve vous Attend</h1>
+                <p>Découvrez le luxe et la tranquillité au cœur de la ville.</p>
+                <a href="#book" class="btn">Réserver maintenant</a>
+            </div>
+        </section>
+
+        <section id="about" class="section-container">
+            <h2>À propos de nous</h2>
+            <p>
+                L'Hôtel Le Rêve Bleu est un havre de paix où le confort et le service de qualité sont notre priorité. Situé dans un cadre idyllique, notre établissement est le lieu parfait pour vos voyages d'affaires ou de loisirs.
+            </p>
+        </section>
+
+        <section id="rooms" class="section-container">
+            <h2>Nos Chambres</h2>
+            <div class="rooms-grid">
+                <div class="room-card">
+                    <img src="image/chambre basique.jpg" alt="Chambre Standard">
+                    <h3>Chambre Standard</h3>
+                    <h3 class="price">99£</h3>
+                    <h3 class="old-price">129£</h3>
+                    <p>Une chambre confortable pour un séjour agréable. Vue sur la ville.</p>
+                </div>
+                <div class="room-card">
+                    <img src="image/chambre-de-luxe.jpg" alt="Suite Luxe">
+                    <h3>Suite Luxe</h3>
+                    <h3 class="price">160£</h3>
+                    <h3 class="old-price">200£</h3>
+                    <p>Spacieuse et élégante, avec un salon séparé et un lit king-size.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="carousel-container" class="section-container">
+            <div class="carousel-slides" id="carousel-slides">
+                <img src="image/chambre-de-luxe.jpg" alt="Suite Luxe">
+                <img src="image/haul.jpg" alt="Hall d'entrée">
+                <img src="image/piscine.jpg" alt="Piscine de l'hôtel">
+                <img src="image/chambre basique.jpg" alt="Chambre Standard">
+                <img src="image/restaurant.jpg" alt="Restaurant de l'hôtel">
+                <img src="image/douche.jpg" alt="Restaurant de l'hôtel">
+                <img src="image/piscine-privee.jpg" alt="Restaurant de l'hôtel">
+            </div>
+            <button id="prevBtn" class="carousel-btn prev-btn">‹</button>
+            <button id="nextBtn" class="carousel-btn next-btn">›</button>
+
+            <div class="carousel-dots" id="carousel-dots"></div>
+        </section>
+
+        <section id="book" class="section-container">
+            <h2>Réserver</h2>
+            <form id="booking-form" class="booking-form">
+                <div class="form-group">
+                    <label for="check-in">Arrivée</label>
+                    <input type="date" id="check-in" required>
+                </div>
+                <div class="form-group">
+                    <label for="check-out">Départ</label>
+                    <input type="date" id="check-out" required>
+                </div>
+                <div class="form-group">
+                    <label for="guests">Nombre de personnes</label>
+                    <input type="number" id="guests" min="1" max="10" value="1" required>
+                </div>
+                <div class="form-group">
+                    <label for="room-type">Type de chambre</label>
+                    <select id="room-type" required>
+                        <option value="standard">Chambre Standard</option>
+                        <option value="luxe">Suite Luxe</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn">Confirmer la réservation</button>
+                <div id="booking-message" class="message"></div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>Hôtel Le Rêve Bleu</p>
+            <p>123 Rue de la Paix, 75000 Paris</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
